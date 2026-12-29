@@ -1,4 +1,4 @@
-# Audacity Cookbook
+# Audacity Cookbook — generate, inspect, and quality-check original game audio
 
 Repeatable game-audio workflows for sound effects, voice cleanup, music loops, loudness review, and delivery exports, using [Audacity](https://www.audacityteam.org/) alongside small, automatable checks.
 
@@ -10,7 +10,7 @@ Repeatable game-audio workflows for sound effects, voice cleanup, music loops, l
 - `tests/test_audio_contract.py` — checks WAV encoding, duration, non-silence, headroom, and byte-for-byte determinism.
 - `.github/workflows/examples.yml` — runs the tests and generates a CI artifact candidate.
 
-## Quick start
+## Quickstart
 
 Requirements: Python 3.11 or newer. No third-party Python packages are required.
 
