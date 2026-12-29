@@ -2,6 +2,11 @@
 
 Repeatable game-audio workflows for sound effects, voice cleanup, music loops, loudness review, and delivery exports, using [Audacity](https://www.audacityteam.org/) alongside small, automatable checks.
 
+
+## Purpose and scope
+
+A compact, testable workflow for generating, inspecting, and delivering original game-audio assets. The first example produces a deterministic WAV fixture; file checks do not replace editor review or human listening.
+
 ## Status
 
 **Status:** first deterministic audio example. CI creates and inspects a WAV file using Python's standard library. No claim is made that the file has been opened in Audacity or passed a human listening review.
