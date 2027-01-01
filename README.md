@@ -25,6 +25,11 @@ python examples/01-first-sfx/generate.py --output build/soft-pulse.wav
 python -m unittest discover -s tests -v
 ```
 
+## Guides
+
+- [Installation and first verification](docs/installation.md) — install Audacity and Python, generate the starter WAV, and inspect it in the editor.
+- [Game audio delivery](docs/game-audio-delivery.md) — delivery specifications, peak headroom versus loudness, loop seams, naming, provenance, and the delivery checklist.
+
 ## Examples / Patterns
 
 - `examples/01-first-sfx/generate.py` — generates a deterministic 350 ms descending-pitch pulse.
